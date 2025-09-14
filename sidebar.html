@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="stylesheet" href="sidebar.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+  <div id="sidebar-app">
+    <div class="header">
+      <h2>🤖 AI Job Assistant</h2>
+      <button id="closeBtn" class="close-btn" title="Close sidebar">✕</button>
+    </div>
+    
+    <div class="content">
+      <div class="status-indicator">
+        <span class="status-dot"></span>
+        <span class="status-text">Ready to assist</span>
+      </div>
+      
+      <div class="profile-section">
+        <h3>Quick Profile</h3>
+        <div class="profile-preview">
+          <div class="field-preview">
+            <span class="field-label">Name:</span>
+            <span class="field-value" id="namePreview">John Doe</span>
+          </div>
+          <div class="field-preview">
+            <span class="field-label">Email:</span>
+            <span class="field-value" id="emailPreview">john@example.com</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="actions">
+        <button id="fillBtn" class="primary-btn">
+          <span class="btn-icon">🚀</span>
+          Auto-fill Application
+        </button>
+        
+        <button id="detectBtn" class="secondary-btn">
+          <span class="btn-icon">🔍</span>
+          Detect Form Fields
+        </button>
+        
+        <button id="settingsBtn" class="secondary-btn">
+          <span class="btn-icon">⚙️</span>
+          Settings
+        </button>
+        
+        <button id="debugBtn" class="secondary-btn" style="display: none;">
+          <span class="btn-icon">🔧</span>
+          Debug Mode
+        </button>
+      </div>
+      
+      <div class="form-detection" id="formDetection" style="display: none;">
+        <h4>🔍 Smart Field Detection:</h4>
+        <div id="detectedFields" class="detected-fields"></div>
+      </div>
+      
+      <div class="site-info">
+        <div class="site-indicator">
+          <span class="site-label">Current site:</span>
+          <span class="site-name" id="siteName">Loading...</span>
+        </div>
+      </div>
+    </div>
+    
+    <div class="footer">
+      <div class="powered-by">Powered by AI ✨</div>
+    </div>
+  </div>
+  
+  <script src="sidebar.js"></script>
+</body>
+</html>
